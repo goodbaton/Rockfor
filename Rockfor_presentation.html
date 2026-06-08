@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rockfor — презентация</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Calibri', sans-serif;
+      background: #1c0f06;
+      color: #f4e0b0;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    .deck {
+      width: min(100%, 420px);
+      display: grid;
+      gap: 24px;
+    }
+    .slide {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0,0,0,.35);
+      background: #321a0b;
+      min-height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .slide.light {
+      background: #201209;
+    }
+    .slide .content {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .title {
+      font-family: 'Georgia', serif;
+      font-size: 3rem;
+      line-height: 1.05;
+      color: #d5af6e;
+      text-align: center;
+      margin: 0;
+    }
+    .subtitle,
+    .text-item,
+    .note {
+      color: #f8f0d8;
+      margin: 0;
+    }
+    .subtitle {
+      text-align: center;
+      font-size: 1.1rem;
+      letter-spacing: .08em;
+    }
+    .text-item {
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .photo-wrap {
+      position: relative;
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+    }
+    .caption {
+      font-family: 'Trebuchet MS', sans-serif;
+      font-size: 1.1rem;
+      text-align: center;
+      color: #d5af6e;
+      padding: 14px 28px 20px;
+    }
+    .footer {
+      font-size: .95rem;
+      color: #d6c09a;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+    .note {
+      font-size: .95rem;
+      color: #d5ad71;
+    }
+    .box {
+      background: rgba(0,0,0,.35);
+      border: 1px solid rgba(213,175,110,.25);
+      border-radius: 18px;
+      padding: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="deck">
+    <section class="slide">
+      <div class="content">
+        <h1 class="title">Rockfor</h1>
+        <p class="subtitle">Лабрадор ретривер • рождён 01.12.2021</p>
+      </div>
+      <div class="photo-wrap">
+        <img src="photo2.jpg" alt="Rockfor" />
+      </div>
+      <div class="content">
+        <p class="note">Минималистичная шоколадно-золотистая презентация с акцентом на фото.</p>
+      </div>
+    </section>
+
+    <section class="slide light">
+      <div class="content box">
+        <h2 class="title" style="font-size:2.6rem;">О Rockfor</h2>
+        <p class="text-item">Порода: лабрадор ретривер</p>
+        <p class="text-item">Дата рождения: 01.12.2021</p>
+        <p class="text-item">Характер: уверенный, мягкий и внимательный</p>
+      </div>
+      <div class="photo-wrap">
+        <img src="photo1.jpg" alt="Rockfor profile" />
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="photo-wrap">
+        <img src="photo3.jpg" alt="Rockfor portrait" />
+      </div>
+      <div class="content">
+        <p class="caption">Rockfor — благородный профиль</p>
+      </div>
+    </section>
+
+    <section class="slide light">
+      <div class="content box">
+        <h2 class="title" style="font-size:2.6rem;">Rockfor в стойке</h2>
+        <p class="text-item">Выдержанная стойка показывает силу и правильную линию тела.</p>
+      </div>
+      <div class="photo-wrap">
+        <img src="photo4.jpg" alt="Rockfor в стойке" />
+      </div>
+    </section>
+
+    <section class="slide light">
+      <div class="content box">
+        <h2 class="title" style="font-size:2.4rem;">Родословная</h2>
+        <p class="text-item">Отец: BRAVO MESSI RKF 4476928</p>
+        <p class="text-item">Мать: HIT OF HIT EUROPA FOR MW RKF 5357373 UCK 096864</p>
+        <p class="note">Данные родителей взяты из добавленного файла родословной.</p>
+      </div>
+      <div class="footer">Файл презентации: <a href="Rockfor_presentation.pptx" style="color:#f8e6b3; text-decoration:none;">скачать PPTX</a></div>
+    </section>
+  </div>
+</body>
+</html>
